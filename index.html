@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Application</title>
+    <link rel="icon" href="./images/favIcon.png" />
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/media.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+    </style>
+  </head>
+  <body>
+    <section class="dashboard">
+      <div class="container">
+        <nav class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <i class="fa-solid fa-bars"></i>
+            <h1 class="h3 m-0">Weather Now</h1>
+          </div>
+          <div class="d-flex align-items-center">
+            <div class="search-box">
+              <label for="search"
+                ><i class="fa-solid fa-magnifying-glass search-icon"></i
+              ></label>
+              <input
+                id="search"
+                class="search"
+                type="text"
+                placeholder="Search City"
+              />
+            </div>
+            <i class="fa-regular fa-bell"></i>
+            <i class="fa-solid fa-gear"></i>
+            <div class="user-img">
+              <img
+                class="w-100 h-100"
+                src="./images/user.jpg"
+                alt="user image"
+              />
+            </div>
+          </div>
+        </nav>
+        <main class="d-flex px-3">
+          <article>
+            <div class="posts d-flex gap-3">
+              <div class="post1">
+                <div class="d-flex gap-1 align-items-center">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <h2 class="m-0 h4">Lagos, Nigeria</h2>
+                </div>
+                <span class="time h6">8:15 AM</span>
+                <div class="d-flex gap-3 pt-3 align-items-center gap-5">
+                  <p class="temp-deg">26</p>
+                  <p class="sun-state">
+                    Partly sunny <span class="feels-like">feels like 28</span>
+                  </p>
+                </div>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe
+                  nihil vero quasi non alias eligendi?
+                </p>
+              </div>
+              <div class="post2 d-flex flex-column justify-content-between">
+                <ul class="options d-flex align-items-center gap-3">
+                  <li><span class="select"> Today </span></li>
+                  <li><span> Week </span></li>
+                  <li><span> Month </span></li>
+                </ul>
+                <div class="row">
+                  <div class="col-md-3">
+                    <div class="inner d-flex flex-column colum">
+                      <span>9.00</span>
+                      <span><i class="fa-solid fa-cloud-sun-rain"></i></span>
+                      <span>26</span>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="inner d-flex flex-column colum">
+                      <span>9.00</span>
+                      <span><i class="fa-solid fa-cloud-sun-rain"></i></span>
+                      <span>26</span>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="inner d-flex flex-column colum">
+                      <span>9.00</span>
+                      <span><i class="fa-solid fa-cloud-sun-rain"></i></span>
+                      <span>26</span>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="inner d-flex flex-column colum">
+                      <span>9.00</span>
+                      <span><i class="fa-solid fa-cloud-sun-rain"></i></span>
+                      <span>26</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h3 class="overview-h">Overview</h3>
+            <div class="overview d-flex gap-3">
+              <div class="row w-100">
+                <div class="overview-post humidity col-md-4">
+                  <div class="inner">
+                    <h3>Humidity</h3>
+                    <i class="fa-solid fa-droplet my-3 text-center w-100"></i>
+                    <div class="d-flex justify-content-between">
+                      <span class="humidity-ratio">67% </span>
+                      <span class="humidity-content"
+                        >Lorem ipsum dolor sit amet
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="overview-post humidity col-md-4">
+                  <div class="inner">
+                    <h3>Humidity</h3>
+                    <i class="fa-solid fa-droplet my-3 text-center w-100"></i>
+                    <div class="d-flex justify-content-between">
+                      <span class="humidity-ratio">67% </span>
+                      <span class="humidity-content"
+                        >Lorem ipsum dolor sit amet
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="overview-post humidity col-md-4">
+                  <div class="inner">
+                    <h3>Humidity</h3>
+                    <i class="fa-solid fa-droplet my-3 text-center w-100"></i>
+                    <div class="d-flex justify-content-between">
+                      <span class="humidity-ratio">67% </span>
+                      <span class="humidity-content"
+                        >Lorem ipsum dolor sit amet
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <aside>
+            <div
+              class="head-of-list d-flex justify-content-between align-items-center px-1"
+            >
+              <h3 class="other-cities">Other Cities</h3>
+              <h5 class="see-all">See all</h5>
+            </div>
+            <div class="box d-flex justify-content-between align-items-center">
+              <div class="box-caption">
+                <h5>China</h5>
+                <h4 class="m-0">Beijing</h4>
+                <p>cloudy</p>
+              </div>
+              <div class="box-icon">
+                <i class="fa-solid fa-cloud-showers-heavy"></i>
+              </div>
+            </div>
+            <div class="box d-flex justify-content-between align-items-center">
+              <div class="box-caption">
+                <h5>China</h5>
+                <h4 class="m-0">Beijing</h4>
+                <p>cloudy</p>
+              </div>
+              <div class="box-icon">
+                <i class="fa-solid fa-cloud-showers-heavy"></i>
+              </div>
+            </div>
+            <div class="box d-flex justify-content-between align-items-center">
+              <div class="box-caption">
+                <h5>China</h5>
+                <h4 class="m-0">Beijing</h4>
+                <p>cloudy</p>
+              </div>
+              <div class="box-icon">
+                <i class="fa-solid fa-cloud-showers-heavy"></i>
+              </div>
+            </div>
+            <div class="box d-flex justify-content-between align-items-center">
+              <div class="box-caption">
+                <h5>China</h5>
+                <h4 class="m-0">Beijing</h4>
+                <p>cloudy</p>
+              </div>
+              <div class="box-icon">
+                <i class="fa-solid fa-cloud-showers-heavy"></i>
+              </div>
+            </div>
+          </aside>
+        </main>
+      </div>
+    </section>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/index.js"></script>
+  </body>
+</html>
